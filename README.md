@@ -19,7 +19,7 @@ asserted about it.
 pip install "certified-mcp @ git+https://github.com/nickharris808/certified-mcp.git@main"
 ```
 
-**Not on PyPI yet.** The name `certified-mcp` is unregistered, so `pip install certified-mcp` installs nothing today — use the line above, which installs exactly the same code. When the package is published this note goes and the plain name works.
+**Not on PyPI.** Do not run `pip install certified-mcp`: this project has not published that name. Use the line above, which installs exactly the same code.
 
 Its four dependencies are declared as git references, so that one line pulls them too.
 
